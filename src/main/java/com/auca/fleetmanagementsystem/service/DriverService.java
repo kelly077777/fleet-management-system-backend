@@ -45,8 +45,6 @@ public class DriverService {
         driver.setLastName(newData.getLastName());
         driver.setPhone(newData.getPhone());
         driver.setLicenseNumber(newData.getLicenseNumber());
-        driver.setVehicle(newData.getVehicle());
-        driver.setLicenseClasses(newData.getLicenseClasses());
         driverRepository.save(driver);
         return "Driver updated successfully";
     }
