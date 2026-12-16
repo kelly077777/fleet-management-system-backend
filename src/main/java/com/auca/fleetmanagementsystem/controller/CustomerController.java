@@ -66,7 +66,7 @@ public class CustomerController {
     @DeleteMapping("/delete/{id}")
     public ResponseEntity<String> deleteCustomer(@PathVariable UUID id){
         String message = customerService.deleteCustomer(id);
-        if (message.equals("Customer delted successfully")){
+        if (message.equals("Customer deleted successfully")){
             return new ResponseEntity<>(message, HttpStatus.OK);
         }else {
             return new ResponseEntity<>(message, HttpStatus.NOT_FOUND);
